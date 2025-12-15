@@ -1,0 +1,160 @@
+body {
+    background-color: #d0bad3;
+    font-family: Inter, sans-serif;
+    color: #3a2f3f;
+}
+
+main{
+    padding-top: 100px;
+}
+section {
+    scroll-margin-top: 80px;
+}
+
+.section {
+    padding: 4.5rem 0;
+}
+
+.navbar {
+    background-color: #cae2bc;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #4c5638;
+    font-family: Poppins, sans-serif;
+}
+
+.nav-link:hover {
+    color: #5a3f66;
+}
+
+.hero-section {
+    background-color: #e6d6ec;
+    padding: 5rem 0;
+}
+
+#profile_photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+    font-family: Poppins, sans-serif;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    max-width: 520px;
+}
+
+h2 {
+  font-family: Poppins, sans-serif;
+  color: #4c5638;
+  margin-bottom: 1.6rem;
+}
+
+p, li {
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #cae2bc;
+  margin-top: 0.5rem;
+}
+
+.laptop-divider {
+    position: relative;
+    height: 0;
+}
+
+.laptop-divider img {
+    position: absolute;
+    left: 50%;
+    top: -60px;
+    transform: translateX(-50%);
+    width: 120px;
+    height: auto;
+    z-index: 10;
+    background-color: #e6d6ec;
+    padding: 18px;
+    border-radius: 28px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.laptop-divider img {
+    transition: transform 0.3s ease;
+}
+
+.laptop-divider img:hover {
+    transform: translateX(-50%) scale(1.05);
+}
+
+.image_3 {
+    width: 85%;
+    max-width: 500px;
+    height: auto;
+    mix-blend-mode: multiply;
+    opacity: 0.45;
+    border-radius: 20px;
+    filter: saturate(90%) brightness(102%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.image_3:hover {
+    opacity: 0.6;
+    transform: scale(1.02);
+}
+
+
+.icon {
+    width: 40px;
+    margin: 0 0.5rem;
+}
+
+.icon {
+  width: 40px;
+  margin: 0 0.5rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.icon:hover {
+  transform: scale(1.08);
+  opacity: 0.75;
+}
+
+
+footer {
+    background-color: #e6d6ec;
+}
+
+#contact img{
+    border-radius: 20%;
+}
+
+#contact h3{
+    font-family: Poppins, sans-serif;
+    color: #4c5638;
+    margin-bottom: 1.5rem;
+}
+
+a {
+  color: #866196;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #424c2f;
+}
